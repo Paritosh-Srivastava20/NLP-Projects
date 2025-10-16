@@ -1,0 +1,9 @@
+nltk
+numpy
+scipy
+scikit-learn
+tensorflow
+torch
+keras
+pandas
+matplotlib
